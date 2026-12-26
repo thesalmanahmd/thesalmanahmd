@@ -1,4 +1,4 @@
-<img src="images/hero-aiops.svg" alt="Salman Ahmed. I build and run infrastructure for AIOps, cloud platforms, data and messaging, and web3 products." width="100%">
+<img src="visuals/hero.svg" alt="Salman Ahmed. I build and run infrastructure for AIOps, cloud platforms, data and messaging, and web3 products." width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/thesalmanahmd"><b>LinkedIn</b></a>
@@ -8,41 +8,41 @@
 
 For 6+ years I've kept production systems running, from cloud support to owning infrastructure end to end. My focus now is **AIOps**: systems that spot problems early, explain the cause and prepare a fix for a human to approve. I'm also studying it formally, in an EduQual Level 6 diploma in AI Operations (2026 to 2028).
 
-<img src="images/aiops.svg" alt="AIOps loop: collect signals, detect unusual behavior, diagnose the likely cause, propose the safest fix, a human approves, and the runbooks improve." width="100%">
+<img src="visuals/aiops.svg" alt="AIOps loop: collect signals, detect unusual behavior, diagnose the likely cause, propose the safest fix, a human approves, and the runbooks improve." width="100%">
 
 ## What I work on
 
 <p align="center">
-  <img src="images/x-cloud.svg" alt="Cloud and Kubernetes: AWS, Azure, GCP, Oracle and Huawei Cloud. EKS, AKS, GKE, OKE and OpenShift, with Istio and Terraform." width="49%">
-  <img src="images/x-data.svg" alt="Data and messaging: PostgreSQL, Aurora, DynamoDB and MongoDB. Kafka on Amazon MSK, RabbitMQ, SQS, SNS and SES." width="49%">
-  <img src="images/x-ai.svg" alt="AI and GPU systems: H100 and A100 machines for Runpod. Bittensor subnets with Neural Internet. AI agents, MCP servers and RAG." width="49%">
-  <img src="images/x-web3.svg" alt="Blockchain and web3: Ethereum-based chains, XRPL, XDC and Solana. QuickNode for node access and Pinata for IPFS storage. MPC wallet custody." width="49%">
-  <img src="images/x-net.svg" alt="Networking and edge: site-to-site VPN on AWS and Oracle Cloud. Istio service mesh and Cloudflare. AWS IoT Greengrass for devices." width="49%">
-  <img src="images/x-sec.svg" alt="Security and compliance: penetration testing, SAST and DAST. SOC 2, ISO 27001 and HIPAA work, built into every release." width="49%">
+  <img src="visuals/x-cloud.svg" alt="Cloud and Kubernetes: AWS, Azure, GCP, Oracle and Huawei Cloud. EKS, AKS, GKE, OKE and OpenShift, with Istio and Terraform." width="49%">
+  <img src="visuals/x-data.svg" alt="Data and messaging: PostgreSQL, Aurora, DynamoDB and MongoDB. Kafka on Amazon MSK, RabbitMQ, SQS, SNS and SES." width="49%">
+  <img src="visuals/x-ai.svg" alt="AI and GPU systems: H100 and A100 machines for Runpod. Bittensor subnets with Neural Internet. AI agents, MCP servers and RAG." width="49%">
+  <img src="visuals/x-web3.svg" alt="Blockchain and web3: Ethereum-based chains, XRPL, XDC and Solana. QuickNode for node access and Pinata for IPFS storage. MPC wallet custody." width="49%">
+  <img src="visuals/x-net.svg" alt="Networking and edge: site-to-site VPN on AWS and Oracle Cloud. Istio service mesh and Cloudflare. AWS IoT Greengrass for devices." width="49%">
+  <img src="visuals/x-sec.svg" alt="Security and compliance: penetration testing, SAST and DAST. SOC 2, ISO 27001 and HIPAA work, built into every release." width="49%">
 </p>
 
 ## Projects you can run
 
 <p align="center">
-  <a href="https://github.com/thesalmanahmd/aiops-incident-engine"><img src="images/card-aiops.svg" alt="aiops-incident-engine: groups noisy alerts into one incident and ranks the likely root cause" width="49%"></a>
-  <a href="https://github.com/thesalmanahmd/cloudops-agent"><img src="images/card-agent.svg" alt="cloudops-agent: finds the runbook, proposes a fix and waits for a human to approve" width="49%"></a>
-  <a href="https://github.com/thesalmanahmd/web3-node-monitor"><img src="images/card-nodes.svg" alt="web3-node-monitor: health checks and alerts for Ethereum, XRPL, Solana and Bittensor nodes" width="49%"></a>
-  <a href="https://github.com/thesalmanahmd/gitops-platform"><img src="images/card-gitops.svg" alt="gitops-platform: Argo CD, Istio strict mTLS and admission policies, run from Git" width="49%"></a>
-  <a href="https://github.com/thesalmanahmd/devsecops-pipeline"><img src="images/card-pipeline.svg" alt="devsecops-pipeline: from commit to signed container image, with a security gate at each step" width="49%"></a>
-  <a href="https://github.com/thesalmanahmd/aws-kubernetes-labs"><img src="images/card-labs.svg" alt="aws-kubernetes-labs: Terraform on AWS, container delivery and Kubernetes scripts" width="49%"></a>
+  <a href="https://github.com/thesalmanahmd/aiops-incident-engine"><img src="visuals/card-aiops.svg" alt="aiops-incident-engine: groups noisy alerts into one incident and ranks the likely root cause" width="49%"></a>
+  <a href="https://github.com/thesalmanahmd/cloudops-agent"><img src="visuals/card-agent.svg" alt="cloudops-agent: finds the runbook, proposes a fix and waits for a human to approve" width="49%"></a>
+  <a href="https://github.com/thesalmanahmd/web3-node-monitor"><img src="visuals/card-nodes.svg" alt="web3-node-monitor: health checks and alerts for Ethereum, XRPL, Solana and Bittensor nodes" width="49%"></a>
+  <a href="https://github.com/thesalmanahmd/gitops-platform"><img src="visuals/card-gitops.svg" alt="gitops-platform: Argo CD, Istio strict mTLS and admission policies, run from Git" width="49%"></a>
+  <a href="https://github.com/thesalmanahmd/devsecops-pipeline"><img src="visuals/card-pipeline.svg" alt="devsecops-pipeline: from commit to signed container image, with a security gate at each step" width="49%"></a>
+  <a href="https://github.com/thesalmanahmd/aws-kubernetes-labs"><img src="visuals/card-labs.svg" alt="aws-kubernetes-labs: Terraform on AWS, container delivery and Kubernetes scripts" width="49%"></a>
 </p>
 
 These are public samples. Most of my professional work lives in private repositories.
 
 ## How I work
 
-<img src="images/flow.svg" alt="Delivery flow: plan, build, secure, ship, observe. An AI agent opens a fix branch, a human approves it, and it merges back." width="100%">
+<img src="visuals/flow.svg" alt="Delivery flow: plan, build, secure, ship, observe. An AI agent opens a fix branch, a human approves it, and it merges back." width="100%">
 
 If a task happens twice, I automate it. If it needs judgment, I give an AI agent the context to help and keep a human in control of the risky step.
 
 ## Toolkit
 
-<img src="images/toolkit.svg" alt="Scrolling list of the tools in the table below" width="100%">
+<img src="visuals/toolkit.svg" alt="Scrolling list of the tools in the table below" width="100%">
 
 | Area | Skills |
 |---|---|
