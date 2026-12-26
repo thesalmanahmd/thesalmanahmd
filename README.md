@@ -27,6 +27,6 @@ If a task happens twice, I automate it. If it needs judgment, I give an AI agent
 
 ## Public work
 
-**[tasks](https://github.com/SalmanAhmed403/tasks)**: Terraform on AWS, a container delivery pipeline, and Kubernetes troubleshooting and scaling scripts.
+**[tasks](https://github.com/thesalmanahmd/tasks)**: Terraform on AWS, a container delivery pipeline, and Kubernetes troubleshooting and scaling scripts.
 
 Most of my professional work lives in private repositories.
