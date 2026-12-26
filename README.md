@@ -24,13 +24,14 @@ For 6+ years I've kept production systems running, from cloud support to owning 
 ## Projects you can run
 
 <p align="center">
-  <a href="https://github.com/thesalmanahmd/aiops-incident-engine"><img src="visuals/card-aiops.svg" alt="aiops-incident-engine: groups noisy alerts into one incident and ranks the likely root cause" width="49%"></a>
-  <a href="https://github.com/thesalmanahmd/cloudops-agent"><img src="visuals/card-agent.svg" alt="cloudops-agent: finds the runbook, proposes a fix and waits for a human to approve" width="49%"></a>
-  <a href="https://github.com/thesalmanahmd/web3-node-monitor"><img src="visuals/card-nodes.svg" alt="web3-node-monitor: health checks and alerts for Ethereum, XRPL, Solana and Bittensor nodes" width="49%"></a>
-  <a href="https://github.com/thesalmanahmd/gitops-platform"><img src="visuals/card-gitops.svg" alt="gitops-platform: Argo CD, Istio strict mTLS and admission policies, run from Git" width="49%"></a>
+  <a href="https://github.com/thesalmanahmd/agentic-incident-response"><img src="visuals/card-incident.svg" alt="agentic-incident-response: finds the root cause, fixes staging by itself and hands production to an engineer" width="99%"></a>
   <a href="https://github.com/thesalmanahmd/devsecops-pipeline"><img src="visuals/card-pipeline.svg" alt="devsecops-pipeline: from commit to signed container image, with a security gate at each step" width="49%"></a>
+  <a href="https://github.com/thesalmanahmd/gitops-platform"><img src="visuals/card-gitops.svg" alt="gitops-platform: Argo CD, Istio strict mTLS and admission policies, run from Git" width="49%"></a>
+  <a href="https://github.com/thesalmanahmd/web3-node-monitor"><img src="visuals/card-nodes.svg" alt="web3-node-monitor: health checks and alerts for Ethereum, XRPL, Solana and Bittensor nodes" width="49%"></a>
   <a href="https://github.com/thesalmanahmd/aws-kubernetes-labs"><img src="visuals/card-labs.svg" alt="aws-kubernetes-labs: Terraform on AWS, container delivery and Kubernetes scripts" width="49%"></a>
 </p>
+
+They follow the path of a release: **DevSecOps** builds, scans and signs it, **DevOps** deploys it from Git, and **AIOps** keeps it healthy.
 
 These are public samples. Most of my professional work lives in private repositories.
 
