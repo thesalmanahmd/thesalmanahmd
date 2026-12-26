@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" alt="Salman Ahmed. I build and run infrastructure for AIOps, cloud platforms, data and messaging, and web3 products." width="100%">
+<img src="assets/hero-aiops.svg" alt="Salman Ahmed. I build and run infrastructure for AIOps, cloud platforms, data and messaging, and web3 products." width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/thesalmanahmd"><b>LinkedIn</b></a>
